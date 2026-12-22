@@ -1,0 +1,7 @@
+tập_dữ_liệu,thuộc_tính,số_giá_trị_thiếu,tổng_số_dòng,tỷ_lệ_thiếu_phần_trăm
+train,Age,177,891,19.87
+train,Cabin,687,891,77.1
+train,Embarked,2,891,0.22
+test,Age,86,418,20.57
+test,Cabin,327,418,78.23
+test,Embarked,0,418,0.0
