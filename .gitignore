@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
+*.egg-info/
+build/
+dist/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/

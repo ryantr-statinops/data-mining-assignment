@@ -1,6 +1,6 @@
 # Báo cáo buổi 1 — Khám phá dữ liệu & Công thức Gower
 
-Báo cáo được sinh tự động bởi `src/main.py` sau khi chạy 3 phase:
+Báo cáo được sinh tự động bởi `sessions/buoi-1/main.py` sau khi chạy 3 phase:
 
 - **Phase A (Bài 4):** Khám phá Heart Disease (Cleveland, UCI).
 - **Phase B (Bài 5):** Khám phá Titanic (Kaggle).
@@ -9,9 +9,8 @@ Báo cáo được sinh tự động bởi `src/main.py` sau khi chạy 3 phase:
 ## Cách chạy
 
 ```bash
-cd buoi-1
-python3 src/main.py
-python3 -m pytest src/tests -v
+python3 sessions/buoi-1/main.py
+python3 -m pytest sessions/buoi-1/tests -v
 ```
 
 ## Dữ liệu đã nạp

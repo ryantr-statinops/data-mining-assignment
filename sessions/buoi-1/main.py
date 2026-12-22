@@ -1,7 +1,7 @@
 """Bài nộp buổi 1 — Khai thác dữ liệu.
 
-Chạy:
-    python main.py
+Chạy (từ thư mục gốc repo):
+    python3 sessions/buoi-1/main.py
 
 File này tự chứa toàn bộ code:
 - Tự tạo thư mục data/ và outputs/.
@@ -843,7 +843,7 @@ def export_readme(results: dict[str, Any]) -> Path:
     lines: list[str] = []
     lines.append("# Báo cáo buổi 1 — Khám phá dữ liệu & Công thức Gower")
     lines.append("")
-    lines.append("Báo cáo được sinh tự động bởi `src/main.py` sau khi chạy 3 phase:")
+    lines.append("Báo cáo được sinh tự động bởi `sessions/buoi-1/main.py` sau khi chạy 3 phase:")
     lines.append("")
     lines.append("- **Phase A (Bài 4):** Khám phá Heart Disease (Cleveland, UCI).")
     lines.append("- **Phase B (Bài 5):** Khám phá Titanic (Kaggle).")
@@ -853,9 +853,8 @@ def export_readme(results: dict[str, Any]) -> Path:
     lines.append("## Cách chạy")
     lines.append("")
     lines.append("```bash")
-    lines.append("cd buoi-1")
-    lines.append("python3 src/main.py")
-    lines.append("python3 -m pytest src/tests -v")
+    lines.append("python3 sessions/buoi-1/main.py")
+    lines.append("python3 -m pytest sessions/buoi-1/tests -v")
     lines.append("```")
     lines.append("")
 
@@ -876,7 +875,9 @@ def export_readme(results: dict[str, Any]) -> Path:
     lines.append("")
     lines.append(_df_to_markdown(heart_missing_nonzero))
     lines.append("")
-    lines.append(f"Tổng số dòng có ít nhất 1 giá trị thiếu: **{p1['rows_with_missing']}** / 303.")
+    lines.append(
+        f"Tổng số dòng có ít nhất 1 giá trị thiếu: **{p1['rows_with_missing']}** / {results['heart_shape'][0]}."
+    )
     lines.append("")
     lines.append("### Điền giá trị thiếu bằng median của cùng biến")
     lines.append("")
