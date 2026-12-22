@@ -1,0 +1,15 @@
+thuộc_tính,ý_nghĩa,nhóm_thang_đo,kiểu_gower
+age,Tuổi (năm),Số (tỷ lệ),numeric
+sex,"Giới tính (1 = nam, 0 = nữ)",Nhị phân đối xứng,binary
+cp,Loại đau ngực (1–4),Định danh,nominal
+trestbps,Huyết áp nghỉ (mm Hg),Số (tỷ lệ),numeric
+chol,Cholesterol huyết thanh (mg/dl),Số (tỷ lệ),numeric
+fbs,Đường huyết đói > 120 mg/dl (1 = có),Nhị phân đối xứng,binary
+restecg,"Điện tâm đồ khi nghỉ (0, 1, 2)",Định danh,nominal
+thalach,Nhịp tim tối đa đạt được,Số (tỷ lệ),numeric
+exang,Đau thắt ngực khi gắng sức (1 = có),Nhị phân đối xứng,binary
+oldpeak,Chênh lệch ST khi gắng sức so với nghỉ,Số (tỷ lệ),numeric
+slope,Độ dốc đoạn ST gắng sức (upsloping < flat < downsloping),Thứ bậc,ordinal
+ca,Số mạch máu chính bị hẹp (0–3),Số rời rạc (tỷ lệ),numeric
+thal,"Xạ hình thalium (3 bình thường, 6 cố định, 7 hồi phục)",Định danh,nominal
+num,"Chẩn đoán bệnh (0 = không bệnh, 1–4 = nặng dần)",Thứ bậc (nhãn),ordinal
